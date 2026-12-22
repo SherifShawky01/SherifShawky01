@@ -1,6 +1,6 @@
 # Sherif Shawky
 
-**AI Software Engineer** · Cyber & AI Innovation at VOIS (Vodafone Intelligent Solutions)<br>
+**AI Software Engineer** · Cyber & AI Innovation at VOIS (Vodafone International Services)<br>
 Alexandria, Egypt · [LinkedIn](https://www.linkedin.com/in/sherif-shawky01/) · [Email](mailto:sherifshawky001@gmail.com)
 
 I take AI projects from first prototype to a running service: LLM applications, retrieval over private
@@ -81,8 +81,8 @@ signal from chance.
 
 | Role | Where | When |
 |---|---|---|
-| Cyber & AI Innovation Software Engineer | VOIS (Vodafone Intelligent Solutions) | Jan 2027 – Present |
-| Gen AI & Software Test Engineer | VOIS (Vodafone Intelligent Solutions) | Aug 2025 – Dec 2026 |
+| Cyber & AI Innovation Software Engineer | VOIS (Vodafone International Services) | Jan 2027 – Present |
+| Gen AI & Software Test Engineer | VOIS (Vodafone International Services) | Aug 2025 – Dec 2026 |
 | Data Scientist & Machine Learning Engineer | Discoverers, remote | Nov 2023 – Aug 2025 |
 | Freelance Machine Learning Engineer, computer vision | Mostaql, remote | Jun 2023 – Feb 2025 |
 
