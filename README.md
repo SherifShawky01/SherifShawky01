@@ -84,7 +84,7 @@ signal from chance.
 | Cyber & AI Innovation Software Engineer | VOIS (Vodafone International Services) | Jan 2027 – Present |
 | Gen AI & Software Test Engineer | VOIS (Vodafone International Services) | Aug 2025 – Dec 2026 |
 | Data Scientist & Machine Learning Engineer | Discoverers, remote | Nov 2023 – Aug 2025 |
-| Freelance Machine Learning Engineer, computer vision | Mostaql, remote | Jun 2023 – Feb 2025 |
+| Freelance Machine Learning Engineer, computer vision | Mostaql, remote | Jun 2023 – Aug 2025 |
 
 **Education:** Professional Diploma in AI and Machine Learning, ITI (2024–2025) ·
 B.Sc. in Electronics and Communications Engineering, Alexandria University, Distinction (2019–2024)
